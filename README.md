@@ -1,5 +1,9 @@
 # Focusly — Pomodoro timer
 
+<img src="docs/flyer.png" alt="focusly flyer" width="420">
+
+**[Download the Android APK](https://github.com/kwyankson10-crypto/focusly/releases/latest)**
+
 Dark, tomato-red productivity timer.
 
 ## Features
